@@ -4,18 +4,19 @@
 - display all cards
 - move a card from list to lineup
 - display lineup (including super villain)
+- destroy card in lineup
 - move a card from lineup to discard
 - display discard
+- move a card from discard to destroyed
 - move a card from discard to deck
 - display deck
 - move a card from deck to hand
 - display hand (including ongoing cards)
 - move a card from hand to discard
-- move a card from discard to destroyed
 
-- move a card from lineup to destroyed
 
-##convenience methods
+
+## convenience methods
 - move all cards from discard into deck
 - move all cards from hand to discard
 
